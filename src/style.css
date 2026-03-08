@@ -1,0 +1,153 @@
+/* General Styles */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f7f6;
+    color: #333;
+}
+
+.resume-container {
+    display: flex;
+    max-width: 1050px;
+    margin: 40px auto;
+    background-color: #fff;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* Sidebar Styling */
+.sidebar {
+    width: 33%;
+    background-color: #1a252f;
+    color: #ecf0f1;
+    padding: 40px 30px;
+}
+
+.sidebar h1 {
+    font-size: 1.8em;
+    margin: 0 0 10px 0;
+    line-height: 1.2;
+    color: #fff;
+}
+
+.subtitle {
+    font-size: 1em;
+    color: #3498db;
+    font-weight: 600;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.contact-info p {
+    margin: 12px 0;
+    font-size: 0.85em;
+    color: #f7f7f7;
+}
+
+.contact-info strong {
+    color: #fff;
+    display: block;
+    margin-bottom: 2px;
+}
+
+.sidebar h2 {
+    font-size: 1.1em;
+    text-transform: uppercase;
+    border-bottom: 1px solid #090e13;
+    padding-bottom: 10px;
+    margin-top: 40px;
+    color: #fff;
+}
+
+/* Main Content Styling */
+.main-content {
+    width: 67%;
+    padding: 50px;
+}
+
+h2 {
+    color: #2c3e50;
+    font-size: 1.4em;
+    border-left: 4px solid #3498db;
+    padding-left: 15px;
+    margin-bottom: 20px;
+    margin-top: 40px;
+}
+
+.main-content h2:first-of-type {
+    margin-top: 0;
+}
+
+.job {
+    margin-bottom: 30px;
+}
+
+.job-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 10px;
+}
+
+.job-title {
+    font-weight: 700;
+    color: #2c3e50;
+    font-size: 1.1em;
+}
+
+.job-meta {
+    color: #7f8c8d;
+    font-size: 0.85em;
+    font-weight: 500;
+}
+
+ul {
+    padding-left: 18px;
+    margin: 0;
+}
+
+li {
+    margin-bottom: 8px;
+    font-size: 0.95em;
+    line-height: 1.6;
+}
+
+/* Skills Tags */
+.skill-group {
+    margin-bottom: 20px;
+}
+
+.skill-group strong {
+    display: block;
+    font-size: 0.8em;
+    color: #95a5a6;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+}
+
+.skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.skill-tag {
+    background-color: #2c3e50;
+    color: #fff;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 0.75em;
+    border: 1px solid #3e4f5f;
+}
+
+.highlight {
+    color: #3498db;
+    font-weight: 600;
+}
